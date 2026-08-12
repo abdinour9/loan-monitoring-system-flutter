@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Loan Monitoring Application">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Loan Monitor">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>Loan Monitoring</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Minimal Firebase Config to Prevent Errors -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+    
+    // DUMMY CONFIG - Just to get the app running
+    const firebaseConfig = {
+      apiKey: "dummy",
+      authDomain: "dummy.firebaseapp.com",
+      projectId: "dummy",
+      storageBucket: "dummy.appspot.com",
+      messagingSenderId: "123456789012",
+      appId: "1:123456789012:web:dummy"
+    };
+    
+    try {
+      const app = initializeApp(firebaseConfig);
+      window.firebaseApp = app;
+      console.log('🔥 Firebase initialized (dummy config)');
+    } catch (e) {
+      console.log('⚠️ Firebase init skipped:', e.message);
+    }
+  </script>
+
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
